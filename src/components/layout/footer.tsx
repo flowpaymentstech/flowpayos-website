@@ -3,6 +3,7 @@
 import React from "react";
 import { cn } from "@/lib/utils";
 import { Github, Twitter, Linkedin, Mail } from "lucide-react";
+import Image from "next/image";
 
 const footerLinks = {
   product: [
@@ -44,11 +45,15 @@ export function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-6 gap-8 mb-12">
           {/* Brand column */}
           <div className="col-span-2">
-            <a href="/" className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-500 to-cyan-500 flex items-center justify-center">
-                <span className="text-white font-bold text-sm">F</span>
-              </div>
-              <span className="font-bold text-lg">
+            <a href="/" className="flex items-center gap-3 mb-4">
+              <Image
+                src="/FlowPayOS-logo.png"
+                alt="FlowPayOS"
+                width={40}
+                height={40}
+                className="h-10 w-10 rounded-xl"
+              />
+              <span className="font-bold text-xl tracking-tight">
                 FlowPay<span className="text-primary">OS</span>
               </span>
             </a>

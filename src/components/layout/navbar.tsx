@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Menu, X, ArrowRight } from "lucide-react";
+import Image from "next/image";
 
 const navLinks = [
   { href: "#how-it-works", label: "How It Works" },
@@ -41,11 +42,16 @@ export function Navbar() {
         <div className="container mx-auto px-4">
           <nav className="flex items-center justify-between h-16 md:h-20">
             {/* Logo */}
-            <a href="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-500 to-cyan-500 flex items-center justify-center">
-                <span className="text-white font-bold text-sm">F</span>
-              </div>
-              <span className="font-bold text-lg">
+            <a href="/" className="flex items-center gap-3">
+              <Image
+                src="/FlowPayOS-logo.png"
+                alt="FlowPayOS"
+                width={40}
+                height={40}
+                className="h-10 w-10 rounded-xl"
+                priority
+              />
+              <span className="font-bold text-xl tracking-tight">
                 FlowPay<span className="text-primary">OS</span>
               </span>
             </a>
