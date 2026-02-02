@@ -1,0 +1,27 @@
+{
+  "name": "FlowPayOS - Agentic Payment Infrastructure",
+  "short_name": "FlowPayOS",
+  "description": "Let AI agents and users express payment intent in natural language and execute deterministically across any rail.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/FlowPayOS-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/FlowPayOS-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["finance", "business", "productivity"],
+  "lang": "en-US",
+  "dir": "ltr"
+}
